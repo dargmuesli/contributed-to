@@ -1,3 +1,10 @@
+## [0.1.3](https://github.com/dargmuesli/contributed-to/compare/0.1.2...0.1.3) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** lock lxml wheels for python 3.15 ([#16](https://github.com/dargmuesli/contributed-to/issues/16)) ([8b3485e](https://github.com/dargmuesli/contributed-to/commit/8b3485ef4c793affde2cb8f4e06ded0e83b33a3b))
+* **deps:** update all non-major dependencies ([#14](https://github.com/dargmuesli/contributed-to/issues/14)) ([d8ff1b1](https://github.com/dargmuesli/contributed-to/commit/d8ff1b16e69606ea60b8e712126711da55318aef))
+
 ## [0.1.2](https://github.com/dargmuesli/contributed-to/compare/0.1.1...0.1.2) (2026-11-23)
 
 ### Bug Fixes
