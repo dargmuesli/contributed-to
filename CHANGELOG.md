@@ -1,3 +1,9 @@
+## [0.1.4](https://github.com/dargmuesli/contributed-to/compare/0.1.3...0.1.4) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([7437efb](https://github.com/dargmuesli/contributed-to/commit/7437efb1d3df98eac1f4e7bfafd3515713859181))
+
 ## [0.1.3](https://github.com/dargmuesli/contributed-to/compare/0.1.2...0.1.3) (2026-12-07)
 
 ### Bug Fixes
