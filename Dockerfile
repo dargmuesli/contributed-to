@@ -13,7 +13,7 @@ COPY ./docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 
 FROM base-image AS development
 
-ENV UV_PROJECT_ENVIRONMENT=venv/development-container
+ENV UV_PROJECT_ENVIRONMENT=.venv-container
 
 VOLUME /srv/app
 
