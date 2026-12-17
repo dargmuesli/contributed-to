@@ -1,3 +1,9 @@
+## [0.1.7](https://github.com/dargmuesli/contributed-to/compare/0.1.6...0.1.7) (2026-12-17)
+
+### Bug Fixes
+
+* **docker:** ignore the development container's venv ([#19](https://github.com/dargmuesli/contributed-to/issues/19)) ([53cd159](https://github.com/dargmuesli/contributed-to/commit/53cd159e6721574f1ece2b84e10219cfd3bce8e5))
+
 ## [0.1.6](https://github.com/dargmuesli/contributed-to/compare/0.1.5...0.1.6) (2026-12-14)
 
 ### Bug Fixes
