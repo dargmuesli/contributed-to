@@ -1,3 +1,9 @@
+## [0.1.9](https://github.com/dargmuesli/contributed-to/compare/0.1.8...0.1.9) (2026-12-18)
+
+### Bug Fixes
+
+* **docker:** refresh base images ([70acaff](https://github.com/dargmuesli/contributed-to/commit/70acaffb93797ea3e16ddce3bfb84e035b08dfcb))
+
 ## [0.1.8](https://github.com/dargmuesli/contributed-to/compare/0.1.7...0.1.8) (2026-12-17)
 
 ### Bug Fixes
